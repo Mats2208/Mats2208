@@ -17,7 +17,7 @@
   <a href="https://www.dolarbluebolivia.click"><img src="https://matsoto.dev/og/dolar-blue-bolivia-en.jpg" alt="Dólar Blue Bolivia project cover featuring the exchange-rate dashboard" width="48%" /></a>
 </p>
 
-**[MCP Packet Tracer](https://github.com/Mats2208/MCP-Packet-Tracer)** · Describe a network in plain language and it gets designed, validated and wired inside Cisco Packet Tracer. 405 stars and 30 forks; network engineers [Simone Spinedi](https://www.youtube.com/watch?v=daJhmwXAKEI) and [Ryan's Routing Table](https://www.youtube.com/watch?v=_dhgNZWzLPA) made videos about it. [Site](https://www.mcpnetwork.top/) · [Case study](https://matsoto.dev/work/mcp-packet-tracer)
+**[MCP Packet Tracer](https://github.com/Mats2208/MCP-Packet-Tracer)** · Describe a network in plain language and it gets designed, validated and wired inside Cisco Packet Tracer. 433 stars and 34 forks; network engineers [Simone Spinedi](https://www.youtube.com/watch?v=daJhmwXAKEI) and [Ryan's Routing Table](https://www.youtube.com/watch?v=_dhgNZWzLPA) made videos about it. [Site](https://www.mcpnetwork.top/) · [Case study](https://matsoto.dev/work/mcp-packet-tracer)
 
 **[Dólar Blue Bolivia](https://www.dolarbluebolivia.click)** · Bolivia's parallel exchange-rate tracker, built and run by me. It pulls from 12 sources every minute and serves a public API other sites use. **1.8M monthly page views** on average from September 2025 to August 2026. [Case study and traffic data](https://matsoto.dev/work/dolar-blue-bolivia)
 
@@ -28,7 +28,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/Mats2208/qwen-image-local"><img src="https://raw.githubusercontent.com/Mats2208/qwen-image-local/main/assets/banner.jpg" alt="Qwen Image Local banner" width="100%" /></a>
 <br/><strong><a href="https://github.com/Mats2208/qwen-image-local">Qwen Image Local</a></strong><br/>
-<sub>Type a prompt or drop up to 10 photos and Qwen-Image-2.1 renders it on a 12 GB GPU in about 35 s. Desktop app and CLI, with an honest benchmark against gpt-image-2. 15 stars, 15 forks.</sub>
+<sub>Type a prompt or drop up to 10 photos and Qwen-Image-2.1 renders it on a 12 GB GPU in about 35 s. Desktop app and CLI, with an honest benchmark against gpt-image-2. 16 stars, 16 forks.</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Mats2208/plomada-sketchup-mcp"><img src="https://raw.githubusercontent.com/Mats2208/plomada-sketchup-mcp/main/docs/img/plano_a_casa.gif" alt="A floor plan turning into a 3D house in SketchUp" width="100%" /></a>
@@ -58,7 +58,23 @@
 - **[Audio Transcriber STT](https://github.com/Mats2208/Audio-Transcriber-STT)** · Audio, video or YouTube to transcript, notes and Q&A, with faster-whisper on your own GPU.
 - **[ScanToSketchUp](https://github.com/Mats2208/ScanToSketchUp)** · Scan a room with an iPhone and get editable geometry in SketchUp.
 - **[DeriBot](https://derivabot.matsoto.dev)** and **[EDOLab](https://github.com/Mats2208/EDO-FRONTEND)** · Math tutors from university: step-by-step multivariable derivatives, and ODEs solved with Euler and RK4.
-- **[lian-li-linux #152](https://github.com/sgtaziz/lian-li-linux/pull/152)** · Merged contribution to an open-source Linux fan and RGB controller.
+
+## Open-source contributions
+
+Fixes I sent to tools I use. Each one starts from a bug I could reproduce.
+
+**Merged**
+- **[mcp-for-blender #444](https://github.com/ahujasid/mcp-for-blender/pull/444)** (36k stars) · On Blender 5, installed as an extension, the add-on crashed because Blender removes `bl_info` after loading it. It now reads its version from a constant.
+- **[lian-li-linux #152](https://github.com/sgtaziz/lian-li-linux/pull/152)** · Wired HydroShift II support in an open-source Linux fan and RGB controller: raw fan duty, no more blank LCD, and a shutdown deadlock fixed.
+
+**Shipped by the team**
+- **[opencode #66545](https://github.com/anomalyco/opencode/pull/66545)** (229k stars) · Auto tabs now hide inside Herdr.app panes. The team shipped the same fix in their batch PR [#66841](https://github.com/anomalyco/opencode/pull/66841), citing mine, and the reporter [confirmed it](https://github.com/anomalyco/opencode/issues/66537) on a real Herdr.app.
+
+**In review**
+- **[opencode #66546](https://github.com/anomalyco/opencode/pull/66546)** · The macOS app shipped Electron's stock executable UUID, so it shared its Local Network permission with other Electron apps.
+- **[ComfyUI #18005](https://github.com/Comfy-Org/ComfyUI/pull/18005)** · "Load Image (from Outputs)" picked up `Thumbs.db` and videos as if they were images.
+- **[Playwright #44402](https://github.com/microsoft/playwright/pull/44402)** · The browser extension lost a tab when Chrome detached it twice within a few seconds.
+- **[HyperFrames #8923](https://github.com/heygen-com/hyperframes/pull/8923)** · A `--start`/`--end` render reported the whole film's length instead of the clip's.
 
 **Stack** · Python · TypeScript · C# · Swift · Rust · SQL · Astro · React · FastAPI · .NET · Tauri · PostgreSQL · Docker · Linux
 
