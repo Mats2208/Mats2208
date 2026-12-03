@@ -70,6 +70,9 @@ Fixes I sent to tools I use. Each one starts from a bug I could reproduce.
 **Shipped by the team**
 - **[opencode #66545](https://github.com/anomalyco/opencode/pull/66545)** (229k stars) · Auto tabs now hide inside Herdr.app panes. The team shipped the same fix in their batch PR [#66841](https://github.com/anomalyco/opencode/pull/66841), citing mine, and the reporter [confirmed it](https://github.com/anomalyco/opencode/issues/66537) on a real Herdr.app.
 
+**Taken over by the team**
+- **[Playwright #44402](https://github.com/microsoft/playwright/pull/44402)** (101k stars) · The browser extension lost a tab when Chrome detached it twice within a few seconds. The team's bot reproduced the bug and confirmed my fix passed its tests, then the team took the issue over in [#44455](https://github.com/microsoft/playwright/pull/44455).
+
 **In review**
 - **[opencode #66546](https://github.com/anomalyco/opencode/pull/66546)** · The macOS app shipped Electron's stock executable UUID, so it shared its Local Network permission with other Electron apps.
 - **[ComfyUI #18005](https://github.com/Comfy-Org/ComfyUI/pull/18005)** · "Load Image (from Outputs)" picked up `Thumbs.db` and videos as if they were images.
