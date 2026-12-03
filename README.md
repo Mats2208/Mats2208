@@ -73,7 +73,6 @@ Fixes I sent to tools I use. Each one starts from a bug I could reproduce.
 **In review**
 - **[opencode #66546](https://github.com/anomalyco/opencode/pull/66546)** · The macOS app shipped Electron's stock executable UUID, so it shared its Local Network permission with other Electron apps.
 - **[ComfyUI #18005](https://github.com/Comfy-Org/ComfyUI/pull/18005)** · "Load Image (from Outputs)" picked up `Thumbs.db` and videos as if they were images.
-- **[Playwright #44402](https://github.com/microsoft/playwright/pull/44402)** · The browser extension lost a tab when Chrome detached it twice within a few seconds.
 - **[HyperFrames #8923](https://github.com/heygen-com/hyperframes/pull/8923)** · A `--start`/`--end` render reported the whole film's length instead of the clip's.
 
 **Stack** · Python · TypeScript · C# · Swift · Rust · SQL · Astro · React · FastAPI · .NET · Tauri · PostgreSQL · Docker · Linux
