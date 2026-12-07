@@ -64,6 +64,7 @@
 Fixes I sent to tools I use. Each one starts from a bug I could reproduce.
 
 **Merged**
+- **[HyperFrames #8923](https://github.com/heygen-com/hyperframes/pull/8923)** (96k stars) · A `--start`/`--end` render returned the whole film's length instead of the clip's. Reviewed and approved by the team.
 - **[mcp-for-blender #444](https://github.com/ahujasid/mcp-for-blender/pull/444)** (36k stars) · On Blender 5, installed as an extension, the add-on crashed because Blender removes `bl_info` after loading it. It now reads its version from a constant.
 - **[lian-li-linux #152](https://github.com/sgtaziz/lian-li-linux/pull/152)** · Wired HydroShift II support in an open-source Linux fan and RGB controller: raw fan duty, no more blank LCD, and a shutdown deadlock fixed.
 
@@ -71,12 +72,11 @@ Fixes I sent to tools I use. Each one starts from a bug I could reproduce.
 - **[opencode #66545](https://github.com/anomalyco/opencode/pull/66545)** (229k stars) · Auto tabs now hide inside Herdr.app panes. The team shipped the same fix in their batch PR [#66841](https://github.com/anomalyco/opencode/pull/66841), citing mine, and the reporter [confirmed it](https://github.com/anomalyco/opencode/issues/66537) on a real Herdr.app.
 
 **Taken over by the team**
-- **[Playwright #44402](https://github.com/microsoft/playwright/pull/44402)** (101k stars) · The browser extension lost a tab when Chrome detached it twice within a few seconds. The team's bot reproduced the bug and confirmed my fix passed its tests, then the team took the issue over in [#44455](https://github.com/microsoft/playwright/pull/44455).
+- **[Playwright #44402](https://github.com/microsoft/playwright/pull/44402)** (101k stars) · The browser extension lost a tab when Chrome detached it twice within a few seconds. The team's bot reproduced the bug and confirmed my fix passed its tests, then the team took the issue over. Their fix is in [#44568](https://github.com/microsoft/playwright/pull/44568).
 
 **In review**
 - **[opencode #66546](https://github.com/anomalyco/opencode/pull/66546)** · The macOS app shipped Electron's stock executable UUID, so it shared its Local Network permission with other Electron apps.
 - **[ComfyUI #18005](https://github.com/Comfy-Org/ComfyUI/pull/18005)** · "Load Image (from Outputs)" picked up `Thumbs.db` and videos as if they were images.
-- **[HyperFrames #8923](https://github.com/heygen-com/hyperframes/pull/8923)** · A `--start`/`--end` render reported the whole film's length instead of the clip's.
 
 **Stack** · Python · TypeScript · C# · Swift · Rust · SQL · Astro · React · FastAPI · .NET · Tauri · PostgreSQL · Docker · Linux
 
