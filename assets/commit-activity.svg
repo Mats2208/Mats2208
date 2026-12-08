@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="140" viewBox="0 0 400 140" role="img" aria-labelledby="title description">
   <title id="title">Public commit activity</title>
-  <desc id="description">Jan 2026 – Dec 2026. 583 commits in own repositories and 185 in community and organization repositories.</desc>
+  <desc id="description">Jan 2026 – Dec 2026. 597 commits in own repositories and 186 in community and organization repositories.</desc>
   <style>
     .card {fill:#fff;stroke:#d0d7de}
     text {font-family:system-ui,-apple-system,sans-serif;fill:#1f2328}
@@ -24,10 +24,10 @@
   <rect class="card" x=".5" y=".5" width="399" height="139" rx="10"/>
   <text class="label" x="16" y="26">PUBLIC COMMITS</text>
   <text class="label" x="384" y="26" text-anchor="end">JAN 2026 – DEC 2026</text>
-  <text class="total" x="16" y="62">583</text>
+  <text class="total" x="16" y="62">597</text>
   <rect class="own" x="16" y="70" width="8" height="8" rx="2"/>
   <text class="muted" x="29" y="78">own repos</text>
-  <text class="total" x="16" y="106">185</text>
+  <text class="total" x="16" y="106">186</text>
   <rect class="other" x="16" y="114" width="8" height="8" rx="2"/>
   <text class="muted" x="29" y="122">community &amp; orgs</text>
   <path class="grid" d="M150 112H384"/><path class="grid" d="M150 80H384"/><path class="grid" d="M150 48H384"/>
@@ -98,9 +98,9 @@
   </g>
   <text class="axis" x="354.75" y="127" text-anchor="middle">N</text>
   <g>
-    <title>Dec 2026 · Own repos 0 · Other repos 0</title>
-    <rect class="own" x="368.25" y="112.00" width="12" height="0.00"/>
-    <rect class="other" x="368.25" y="112.00" width="12" height="0.00"/>
+    <title>Dec 2026 · Own repos 14 · Other repos 1</title>
+    <rect class="own" x="368.25" y="108.75" width="12" height="3.25"/>
+    <rect class="other" x="368.25" y="108.52" width="12" height="0.23"/>
   </g>
   <text class="axis" x="374.25" y="127" text-anchor="middle">D</text>
 </svg>
