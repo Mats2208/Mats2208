@@ -17,7 +17,7 @@
   <a href="https://www.dolarbluebolivia.click"><img src="https://matsoto.dev/og/dolar-blue-bolivia-en.jpg" alt="Dólar Blue Bolivia project cover featuring the exchange-rate dashboard" width="48%" /></a>
 </p>
 
-**[MCP Packet Tracer](https://github.com/Mats2208/MCP-Packet-Tracer)** · Describe a network in plain language and it gets designed, validated and wired inside Cisco Packet Tracer. 433 stars and 34 forks; network engineers [Simone Spinedi](https://www.youtube.com/watch?v=daJhmwXAKEI) and [Ryan's Routing Table](https://www.youtube.com/watch?v=_dhgNZWzLPA) made videos about it. [Site](https://www.mcpnetwork.top/) · [Case study](https://matsoto.dev/work/mcp-packet-tracer)
+**[MCP Packet Tracer](https://github.com/Mats2208/MCP-Packet-Tracer)** · Describe a network in plain language and it gets designed, validated and wired inside Cisco Packet Tracer. 473 stars and 37 forks; network engineers [Simone Spinedi](https://www.youtube.com/watch?v=daJhmwXAKEI) and [Ryan's Routing Table](https://www.youtube.com/watch?v=_dhgNZWzLPA) made videos about it. [Site](https://www.mcpnetwork.top/) · [Case study](https://matsoto.dev/work/mcp-packet-tracer)
 
 **[Dólar Blue Bolivia](https://www.dolarbluebolivia.click)** · Bolivia's parallel exchange-rate tracker, built and run by me. It pulls from 12 sources every minute and serves a public API other sites use. **1.8M monthly page views** on average from September 2025 to August 2026. [Case study and traffic data](https://matsoto.dev/work/dolar-blue-bolivia)
 
@@ -28,11 +28,11 @@
 <td width="50%" valign="top">
 <a href="https://github.com/Mats2208/qwen-image-local"><img src="https://raw.githubusercontent.com/Mats2208/qwen-image-local/main/assets/banner.jpg" alt="Qwen Image Local banner" width="100%" /></a>
 <br/><strong><a href="https://github.com/Mats2208/qwen-image-local">Qwen Image Local</a></strong><br/>
-<sub>Type a prompt or drop up to 10 photos and Qwen-Image-2.1 renders it on a 12 GB GPU in about 35 s. Desktop app and CLI, with an honest benchmark against gpt-image-2. 16 stars, 16 forks.</sub>
+<sub>Type a prompt or drop up to 10 photos and Qwen-Image-2.1 renders it on a 12 GB GPU in about 35 s. Desktop app and CLI, with an honest benchmark against gpt-image-2. 21 stars, 16 forks.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Mats2208/plomada-sketchup-mcp"><img src="https://raw.githubusercontent.com/Mats2208/plomada-sketchup-mcp/main/docs/img/plano_a_casa.gif" alt="A floor plan turning into a 3D house in SketchUp" width="100%" /></a>
-<br/><strong><a href="https://github.com/Mats2208/plomada-sketchup-mcp">Plomada</a></strong><br/>
+<a href="https://github.com/Mats2208/sketchup-mcp-plomada"><img src="https://raw.githubusercontent.com/Mats2208/sketchup-mcp-plomada/main/docs/img/plano_a_casa.gif" alt="A floor plan turning into a 3D house in SketchUp" width="100%" /></a>
+<br/><strong><a href="https://github.com/Mats2208/sketchup-mcp-plomada">Plomada</a></strong><br/>
 <sub>Tell your AI "build this plan in SketchUp": any CAD plan, DWG or prompt comes out as the exact building, with manifold walls, real openings and one Ctrl+Z.</sub>
 </td>
 </tr>
@@ -64,19 +64,18 @@
 Fixes I sent to tools I use. Each one starts from a bug I could reproduce.
 
 **Merged**
-- **[HyperFrames #8923](https://github.com/heygen-com/hyperframes/pull/8923)** (96k stars) · A `--start`/`--end` render returned the whole film's length instead of the clip's. Reviewed and approved by the team.
-- **[mcp-for-blender #444](https://github.com/ahujasid/mcp-for-blender/pull/444)** (36k stars) · On Blender 5, installed as an extension, the add-on crashed because Blender removes `bl_info` after loading it. It now reads its version from a constant.
+- **[midulive](https://github.com/midudev/midulive/commit/5530fcf)** ([midudev](https://github.com/midudev)'s macOS streaming app) · A destination never went live when its RTMP server rejected the legacy `releaseStream` or `FCPublish` calls. The repo only takes pull requests from collaborators, so I reported it in [issue #2](https://github.com/midudev/midulive/issues/2) with a tested fix, and midudev landed my commit as is.
+- **[HyperFrames #8923](https://github.com/heygen-com/hyperframes/pull/8923)** (98k stars) · A `--start`/`--end` render returned the whole film's length instead of the clip's. Reviewed and approved by the team.
+- **[mcp-for-blender #444](https://github.com/ahujasid/mcp-for-blender/pull/444)** (38k stars) · On Blender 5, installed as an extension, the add-on crashed because Blender removes `bl_info` after loading it. It now reads its version from a constant.
 - **[lian-li-linux #152](https://github.com/sgtaziz/lian-li-linux/pull/152)** · Wired HydroShift II support in an open-source Linux fan and RGB controller: raw fan duty, no more blank LCD, and a shutdown deadlock fixed.
 
 **Shipped by the team**
-- **[opencode #66545](https://github.com/anomalyco/opencode/pull/66545)** (229k stars) · Auto tabs now hide inside Herdr.app panes. The team shipped the same fix in their batch PR [#66841](https://github.com/anomalyco/opencode/pull/66841), citing mine, and the reporter [confirmed it](https://github.com/anomalyco/opencode/issues/66537) on a real Herdr.app.
-
-**Taken over by the team**
-- **[Playwright #44402](https://github.com/microsoft/playwright/pull/44402)** (101k stars) · The browser extension lost a tab when Chrome detached it twice within a few seconds. The team's bot reproduced the bug and confirmed my fix passed its tests, then the team took the issue over. Their fix is in [#44568](https://github.com/microsoft/playwright/pull/44568).
+- **[opencode #66545](https://github.com/anomalyco/opencode/pull/66545)** (232k stars) · Auto tabs now hide inside Herdr.app panes. The team shipped the same fix in their batch PR [#66841](https://github.com/anomalyco/opencode/pull/66841), citing mine, and the reporter [confirmed it](https://github.com/anomalyco/opencode/issues/66537) on a real Herdr.app.
+- **[Playwright #44402](https://github.com/microsoft/playwright/pull/44402)** (102k stars) · The browser extension lost a tab when Chrome detached it twice within a few seconds. The team's bot reproduced the bug and confirmed my fix passed its tests; the team then shipped its own fix in [#44568](https://github.com/microsoft/playwright/pull/44568).
 
 **In review**
-- **[opencode #66546](https://github.com/anomalyco/opencode/pull/66546)** · The macOS app shipped Electron's stock executable UUID, so it shared its Local Network permission with other Electron apps.
-- **[ComfyUI #18005](https://github.com/Comfy-Org/ComfyUI/pull/18005)** · "Load Image (from Outputs)" picked up `Thumbs.db` and videos as if they were images.
+- **[opencode #66546](https://github.com/anomalyco/opencode/pull/66546)** (232k stars) · The macOS app shipped Electron's stock executable UUID, so it shared its Local Network permission with other Electron apps.
+- **[ComfyUI #18005](https://github.com/Comfy-Org/ComfyUI/pull/18005)** (151k stars) · "Load Image (from Outputs)" picked up `Thumbs.db` and videos as if they were images.
 
 **Stack** · Python · TypeScript · C# · Swift · Rust · SQL · Astro · React · FastAPI · .NET · Tauri · PostgreSQL · Docker · Linux
 
