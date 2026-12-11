@@ -17,7 +17,7 @@
   <a href="https://www.dolarbluebolivia.click"><img src="https://matsoto.dev/og/dolar-blue-bolivia-en.jpg" alt="Dólar Blue Bolivia project cover featuring the exchange-rate dashboard" width="48%" /></a>
 </p>
 
-**[MCP Packet Tracer](https://github.com/Mats2208/MCP-Packet-Tracer)** · Describe a network in plain language and it gets designed, validated and wired inside Cisco Packet Tracer. 473 stars and 37 forks; network engineers [Simone Spinedi](https://www.youtube.com/watch?v=daJhmwXAKEI) and [Ryan's Routing Table](https://www.youtube.com/watch?v=_dhgNZWzLPA) made videos about it. [Site](https://www.mcpnetwork.top/) · [Case study](https://matsoto.dev/work/mcp-packet-tracer)
+**[MCP Packet Tracer](https://github.com/Mats2208/MCP-Packet-Tracer)** · Describe a network in plain language and it gets designed, validated and wired inside Cisco Packet Tracer. 472 stars and 38 forks; network engineers [Simone Spinedi](https://www.youtube.com/watch?v=daJhmwXAKEI) and [Ryan's Routing Table](https://www.youtube.com/watch?v=_dhgNZWzLPA) made videos about it. [Site](https://www.mcpnetwork.top/) · [Case study](https://matsoto.dev/work/mcp-packet-tracer)
 
 **[Dólar Blue Bolivia](https://www.dolarbluebolivia.click)** · Bolivia's parallel exchange-rate tracker, built and run by me. It pulls from 12 sources every minute and serves a public API other sites use. **1.8M monthly page views** on average from September 2025 to August 2026. [Case study and traffic data](https://matsoto.dev/work/dolar-blue-bolivia)
 
@@ -64,7 +64,8 @@
 Fixes I sent to tools I use. Each one starts from a bug I could reproduce.
 
 **Merged**
-- **[midulive](https://github.com/midudev/midulive/commit/5530fcf)** ([midudev](https://github.com/midudev)'s macOS streaming app) · A destination never went live when its RTMP server rejected the legacy `releaseStream` or `FCPublish` calls. The repo only takes pull requests from collaborators, so I reported it in [issue #2](https://github.com/midudev/midulive/issues/2) with a tested fix, and midudev landed my commit as is.
+- **[opencode #66546](https://github.com/anomalyco/opencode/pull/66546)** (232k stars) · The macOS app shipped Electron's stock executable UUID and never declared Local Network use, so it couldn't reach an OpenCode server on the LAN. Each build now gets its own UUID plus the Local Network prompt text. I verified it on a signed build on macOS, and the team reviewed and merged it.
+- **[midulive](https://github.com/midudev/midulive/commit/5530fcf)** (700+ stars, [midudev](https://github.com/midudev)'s macOS streaming app) · A destination never went live when its RTMP server rejected the legacy `releaseStream` or `FCPublish` calls. The repo only takes pull requests from collaborators, so I reported it in [issue #2](https://github.com/midudev/midulive/issues/2) with a tested fix, and midudev landed my commit as is.
 - **[HyperFrames #8923](https://github.com/heygen-com/hyperframes/pull/8923)** (98k stars) · A `--start`/`--end` render returned the whole film's length instead of the clip's. Reviewed and approved by the team.
 - **[mcp-for-blender #444](https://github.com/ahujasid/mcp-for-blender/pull/444)** (38k stars) · On Blender 5, installed as an extension, the add-on crashed because Blender removes `bl_info` after loading it. It now reads its version from a constant.
 - **[lian-li-linux #152](https://github.com/sgtaziz/lian-li-linux/pull/152)** · Wired HydroShift II support in an open-source Linux fan and RGB controller: raw fan duty, no more blank LCD, and a shutdown deadlock fixed.
@@ -74,7 +75,6 @@ Fixes I sent to tools I use. Each one starts from a bug I could reproduce.
 - **[Playwright #44402](https://github.com/microsoft/playwright/pull/44402)** (102k stars) · The browser extension lost a tab when Chrome detached it twice within a few seconds. The team's bot reproduced the bug and confirmed my fix passed its tests; the team then shipped its own fix in [#44568](https://github.com/microsoft/playwright/pull/44568).
 
 **In review**
-- **[opencode #66546](https://github.com/anomalyco/opencode/pull/66546)** (232k stars) · The macOS app shipped Electron's stock executable UUID, so it shared its Local Network permission with other Electron apps.
 - **[ComfyUI #18005](https://github.com/Comfy-Org/ComfyUI/pull/18005)** (151k stars) · "Load Image (from Outputs)" picked up `Thumbs.db` and videos as if they were images.
 
 **Stack** · Python · TypeScript · C# · Swift · Rust · SQL · Astro · React · FastAPI · .NET · Tauri · PostgreSQL · Docker · Linux
