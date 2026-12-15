@@ -26,7 +26,7 @@
 
 **[MCP Packet Tracer](https://github.com/Mats2208/MCP-Packet-Tracer)** · Describe a network in plain language: an AI designs it, validates it and builds it inside Cisco Packet Tracer, then checks it with ping. 476 stars and 39 forks, more than 15,000 release downloads, and about 6,800 downloads from [PyPI](https://pypi.org/project/packet-tracer-mcp/) in the last month. Network engineers [Simone Spinedi](https://www.youtube.com/watch?v=daJhmwXAKEI) and [Ryan's Routing Table](https://www.youtube.com/watch?v=_dhgNZWzLPA) made videos about it. [Site](https://www.mcpnetwork.top/) · [Case study](https://matsoto.dev/work/mcp-packet-tracer)
 
-**[Dólar Blue Bolivia](https://www.dolarbluebolivia.click)** · Bolivia's parallel exchange-rate tracker, built and run by me since 2024. It reads exchanges, P2P markets, banks and the central bank around the clock, and serves a public API that other sites use. It averaged about 1.8 million page views a month from November 2025 to October 2026. I run all of it: Linux server, API and background jobs, server-side rendered site, bots, and fintech sponsors. [Case study](https://matsoto.dev/work/dolar-blue-bolivia)
+**[Dólar Blue Bolivia](https://www.dolarbluebolivia.click)** · Bolivia's parallel exchange-rate tracker and the first Google result for "dolar blue bolivia", built and run by me since 2024. It reads exchanges, P2P markets, banks and the central bank around the clock, and serves a public API that other sites use. It averaged about 1.8 million page views a month from November 2025 to October 2026. I run all of it: Linux server, API and background jobs, server-side rendered site, bots, and fintech sponsors. [Case study](https://matsoto.dev/work/dolar-blue-bolivia)
 
 ## Open-source contributions
 
@@ -138,4 +138,4 @@ Fixes I sent to tools I use. Each one starts from a bug I could reproduce.
   </a>
 </p>
 
-<sub>Numbers as of December 15, 2026. Sources: GitHub API (stars, forks, release downloads), pypistats.org and npm (package downloads), and Google Analytics 4 (page views). GitRanks badges update daily.</sub>
+<sub>Numbers as of December 15, 2026. Sources: GitHub API (stars, forks, release downloads), pypistats.org and npm (package downloads), Google Analytics 4 (page views) and Google Search Console (search position, checked in October 2026). GitRanks badges update daily.</sub>
