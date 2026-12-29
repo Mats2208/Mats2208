@@ -57,9 +57,9 @@ Fixes I sent to tools I use. Each one starts from a bug I could reproduce.
 <sub>Type a prompt or drop up to 10 photos and Qwen-Image-2.1 renders it on a 12 GB GPU in about 35 s. Desktop app and CLI, with an honest benchmark against gpt-image-2. 22 stars, 18 forks.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Mats2208/sketchup-mcp-plomada"><img src="https://raw.githubusercontent.com/Mats2208/sketchup-mcp-plomada/main/docs/img/plano_a_casa.gif" alt="A floor plan turning into a 3D house in SketchUp" width="100%" /></a>
-<br/><strong><a href="https://github.com/Mats2208/sketchup-mcp-plomada">Plomada</a></strong><br/>
-<sub>Tell your AI "build this plan in SketchUp": any CAD plan, DWG or prompt comes out as the exact building, with manifold walls, real openings and one Ctrl+Z.</sub>
+<a href="https://mats2208.github.io/sketchup-mcp-plomada/"><img src="https://raw.githubusercontent.com/Mats2208/sketchup-mcp-plomada/main/web/public/og.jpg" alt="Plomada website: a two-storey house built in SketchUp by its Ruby scripts" width="100%" /></a>
+<br/><strong><a href="https://mats2208.github.io/sketchup-mcp-plomada/">Plomada</a></strong> · <a href="https://github.com/Mats2208/sketchup-mcp-plomada">Code</a><br/>
+<sub>Your agent reads a drawing or a brief, writes the building in Ruby inside SketchUp, then looks at it, measures it and corrects it. New in 0.8: a Ruby kit for walls, roofs and stairs, and a website (in Spanish).</sub>
 </td>
 </tr>
 <tr>
